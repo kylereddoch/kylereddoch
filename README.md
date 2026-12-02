@@ -87,11 +87,11 @@ npx kylereddoch
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [A First Sale and More Tinkering &lpar;Week 48, 2026&rpar;](https://www.kylereddoch.me/notes/2026/week-48-2026/)
 - [Drupal&#39;s Second Installer Fix Changes What a Closed Ticket Means](https://www.kylereddoch.me/blog/drupal-installer-second-fix-msp-verification/)
 - [Security Signal Weekly: November 21-27, 2026](https://www.kylereddoch.me/blog/security-signal-weekly-november-21-27-2026/)
 - [When the Security Agent Goes Quiet, Your Dashboard Needs an Exception](https://www.kylereddoch.me/blog/inactive-edr-agents-visibility-exceptions-msp/)
 - [Black Friday Prep and a Good Kind of Busy &lpar;Week 47, 2026&rpar;](https://www.kylereddoch.me/notes/2026/week-47-2026/)
-- [An Outlook Spoofing Advisory Isn&#39;t a Complete Incident Story](https://www.kylereddoch.me/blog/outlook-spoofing-advisory-msp-verification/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://www.kylereddoch.me/blog/)

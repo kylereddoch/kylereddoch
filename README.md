@@ -87,11 +87,11 @@ npx kylereddoch
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Already patched Acronis Backup? Check the cPanel plugin build again](https://www.kylereddoch.me/blog/acronis-backup-hosting-plugin-cve-2026-87887/)
 - [What the NSA’s Encryption Warning Means for the Rest of Us](https://www.kylereddoch.me/blog/post-quantum-cryptography-work-home/)
 - [A First Sale and More Tinkering &lpar;Week 48, 2026&rpar;](https://www.kylereddoch.me/notes/2026/week-48-2026/)
 - [Drupal&#39;s Second Installer Fix Changes What a Closed Ticket Means](https://www.kylereddoch.me/blog/drupal-installer-second-fix-msp-verification/)
 - [Security Signal Weekly: November 21-27, 2026](https://www.kylereddoch.me/blog/security-signal-weekly-november-21-27-2026/)
-- [When the Security Agent Goes Quiet, Your Dashboard Needs an Exception](https://www.kylereddoch.me/blog/inactive-edr-agents-visibility-exceptions-msp/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://www.kylereddoch.me/blog/)

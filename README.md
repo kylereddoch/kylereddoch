@@ -87,11 +87,11 @@ npx kylereddoch
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [BudgetDenied, Trayage, and Three New Themes &lpar;Weeks 49 &amp; 50, 2026&rpar;](https://www.kylereddoch.me/notes/2026/week-49-50-2026/)
+- [I Redesigned CybersecKyle and Kept All Three Themes](https://www.kylereddoch.me/blog/why-cyberseckyle-has-three-themes/)
 - [Security Signal Weekly: December 5-11, 2026](https://www.kylereddoch.me/blog/security-signal-weekly-december-5-11-2026/)
 - [Introducing BudgetDenied: Free Tools for Hands-On IT](https://www.kylereddoch.me/blog/introducing-budget-denied/)
 - [How to tell whether Windows LAPS actually rotated the password](https://www.kylereddoch.me/blog/windows-laps-password-rotation-verification/)
-- [Already patched Acronis Backup? Check the cPanel plugin build again](https://www.kylereddoch.me/blog/acronis-backup-hosting-plugin-cve-2026-87887/)
-- [What the NSA’s Encryption Warning Means for the Rest of Us](https://www.kylereddoch.me/blog/post-quantum-cryptography-work-home/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://www.kylereddoch.me/blog/)

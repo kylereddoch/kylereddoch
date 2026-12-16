@@ -87,11 +87,11 @@ npx kylereddoch
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [What is NemesIIS, and what should IIS admins do about it?](https://www.kylereddoch.me/blog/nemesiis-iis-patching-network-investigation/)
 - [BudgetDenied, Trayage, and Three New Themes &lpar;Weeks 49 &amp; 50, 2026&rpar;](https://www.kylereddoch.me/notes/2026/week-49-50-2026/)
 - [I Redesigned CybersecKyle and Kept All Three Themes](https://www.kylereddoch.me/blog/why-cyberseckyle-has-three-themes/)
 - [Security Signal Weekly: December 5-11, 2026](https://www.kylereddoch.me/blog/security-signal-weekly-december-5-11-2026/)
 - [Introducing BudgetDenied: Free Tools for Hands-On IT](https://www.kylereddoch.me/blog/introducing-budget-denied/)
-- [How to tell whether Windows LAPS actually rotated the password](https://www.kylereddoch.me/blog/windows-laps-password-rotation-verification/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://www.kylereddoch.me/blog/)

@@ -87,11 +87,11 @@ npx kylereddoch
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [A Weight Loss Update, Doomsday, and Exam Prep &lpar;Weeks 51 &amp; 52, 2026&rpar;](https://www.kylereddoch.me/notes/2026/week-51-52-2026/)
+- [Security Signal Weekly: December 19-25, 2026](https://www.kylereddoch.me/blog/security-signal-weekly-december-19-25-2026/)
 - [Small Business Cybersecurity Needs a Baseline People Can Actually Maintain](https://www.kylereddoch.me/blog/small-business-cybersecurity-baseline-90-day-plan/)
 - [OpenAI’s Skydive is on Windows. I’d Keep It Off the Work PC.](https://www.kylereddoch.me/blog/openai-skydive-windows-work-pc/)
 - [Security Signal Weekly: December 12-18, 2026](https://www.kylereddoch.me/blog/security-signal-weekly-december-12-18-2026/)
-- [Cloudflare changed its 1.1.1.1 privacy promise. Should you change DNS?](https://www.kylereddoch.me/blog/cloudflare-1111-privacy-policy-dns-decision/)
-- [What is NemesIIS, and what should IIS admins do about it?](https://www.kylereddoch.me/blog/nemesiis-iis-patching-network-investigation/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://www.kylereddoch.me/blog/)

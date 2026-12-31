@@ -87,11 +87,11 @@ npx kylereddoch
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Cybersecurity in 2026: What We Learned](https://www.kylereddoch.me/blog/cybersecurity-2026-year-in-review/)
+- [I Redid CybersecKyle’s Open Graph Images and Lost the Hoodie](https://www.kylereddoch.me/blog/putting-my-face-on-cyberseckyle-link-previews/)
 - [December 2026](https://www.kylereddoch.me/blog/december-2026/)
 - [Your Business Pays for the Domain. Who Controls It?](https://www.kylereddoch.me/blog/business-domain-registrar-access-checklist/)
 - [A Weight Loss Update, Doomsday, and Exam Prep &lpar;Weeks 51 &amp; 52, 2026&rpar;](https://www.kylereddoch.me/notes/2026/week-51-52-2026/)
-- [Security Signal Weekly: December 19-25, 2026](https://www.kylereddoch.me/blog/security-signal-weekly-december-19-25-2026/)
-- [Small Business Cybersecurity Needs a Baseline People Can Actually Maintain](https://www.kylereddoch.me/blog/small-business-cybersecurity-baseline-90-day-plan/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://www.kylereddoch.me/blog/)
